@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FitLife - Your Fitness Companion</title>
+  <link rel="stylesheet" href="./assets/css/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav" aria-label="Primary Navigation">
+      <a class="logo" href="#home">FitLife</a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="primary-menu" aria-label="Toggle navigation">☰</button>
+      <ul id="primary-menu" class="menu">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#diets">Diet Plans</a></li>
+        <li><a href="#booking">Book Gym</a></li>
+        <li><a href="#subscriptions">Subscriptions</a></li>
+        <li><a href="#shop">Shop</a></li>
+        <li><a href="#cart">Cart <span class="cart-count" aria-live="polite">0</span></a></li>
+      </ul>
+    </nav>
+  </header>
+  <main id="home" class="hero">
+    <section class="hero-content">
+      <h1>Transform Your Fitness Journey</h1>
+      <p>Personalized diet plans, easy gym bookings, flexible subscriptions, and quality apparel.</p>
+      <a class="cta" href="#diets">Explore Diet Plans</a>
+    </section>
+  </main>
+  <section id="diets" class="section">
+    <h2>Healthy Diet Plans</h2>
+    <div class="filters">
+      <label>Goal
+        <select id="diet-goal">
+          <option value="all">All</option>
+          <option value="weight-loss">Weight Loss</option>
+          <option value="muscle-gain">Muscle Gain</option>
+          <option value="maintenance">Maintenance</option>
+        </select>
+      </label>
+      <label>Preference
+        <select id="diet-pref">
+          <option value="all">All</option>
+          <option value="vegetarian">Vegetarian</option>
+          <option value="vegan">Vegan</option>
+          <option value="keto">Keto</option>
+        </select>
+      </label>
+    </div>
+    <div id="diet-list" class="grid" aria-live="polite"></div>
+  </section>
+  <section id="booking" class="section">
+    <h2>Book Gym Openings</h2>
+    <div class="booking-controls">
+      <label>Date <input type="date" id="booking-date" /></label>
+      <label>Location
+        <select id="booking-location">
+          <option>Downtown</option>
+          <option>Uptown</option>
+          <option>Waterfront</option>
+        </select>
+      </label>
+      <button id="find-slots">Find Slots</button>
+    </div>
+    <div id="slot-list" class="grid" aria-live="polite"></div>
+    <h3>Your Reservations</h3>
+    <ul id="reservations" class="list"></ul>
+  </section>
+  <section id="subscriptions" class="section">
+    <h2>Subscriptions</h2>
+    <div id="plans" class="grid"></div>
+    <div id="current-plan" class="current-plan" aria-live="polite"></div>
+  </section>
+  <section id="shop" class="section">
+    <h2>Apparel Shop</h2>
+    <div id="products" class="grid"></div>
+  </section>
+  <section id="cart" class="section">
+    <h2>Your Cart</h2>
+    <div id="cart-items" class="list"></div>
+    <div class="cart-summary">
+      <span id="cart-total">--.00</span>
+      <button id="checkout">Checkout</button>
+    </div>
+    <div id="checkout-status" aria-live="polite"></div>
+  </section>
+  <footer class="site-footer">
+    <p>© <span id="year"></span> FitLife. All rights reserved.</p>
+  </footer>
+  <script src="./assets/js/app.js"></script>
+</body>
+</html>
